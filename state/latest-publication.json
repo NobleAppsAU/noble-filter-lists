@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-01T07:36:25.715Z",
-  "manifestSHA256": "6f54116ed4e8b34cefd724251cf54c1be4a8229a5447e6b632bd8647aedfd298",
+  "publishedAt": "2026-11-25T10:07:52.159Z",
+  "manifestSHA256": "f5ff4861d2ea9c54f57781ba5e3a32391ca78cdd562cbdb48f44b10e252b029f",
   "converter": {
     "name": "AdGuard SafariConverterLib",
     "version": "4.3.0",
@@ -11,20 +11,20 @@
     {
       "id": "easylist",
       "sourceURL": "https://easylist.to/easylist/easylist.txt",
-      "sourceVersion": "202611010726",
+      "sourceVersion": "202611250959",
       "url": "https://filters.matthewnoble.au/v1/apple/easylist.json",
-      "sha256": "d714745faf150c3bdf7424ac7e0ec83c72ac617b3f0e419c981113978c4c0f5d",
-      "byteCount": 7377032,
-      "ruleCount": 58214
+      "sha256": "a65faafe611a8d018972b1db4fcded266a9f145f0763f1a8e243c4d464e23e53",
+      "byteCount": 7548766,
+      "ruleCount": 59833
     },
     {
       "id": "easyprivacy",
       "sourceURL": "https://easylist.to/easylist/easyprivacy.txt",
-      "sourceVersion": "202611010726",
+      "sourceVersion": "202611250959",
       "url": "https://filters.matthewnoble.au/v1/apple/easyprivacy.json",
-      "sha256": "2ba23c8a925dd4e49c89a47a06aaa9c6234a04f95680ad9c2f29fb7319ea76d0",
-      "byteCount": 6159369,
-      "ruleCount": 56435
+      "sha256": "2ee9d6dcfa0fd2034f228fd628e0671d337d91643b26d5523d3f66e1f0f50d97",
+      "byteCount": 6199038,
+      "ruleCount": 56817
     }
   ]
 }
