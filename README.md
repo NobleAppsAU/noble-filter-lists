@@ -45,6 +45,30 @@ npm test
 npm run check
 ```
 
+## Reviewing dependency updates
+
+Dependabot checks npm and GitHub Actions weekly. Routine minor and patch
+updates to development tools are grouped. Review major versions, security
+fixes and changes to pinned actions separately. Check the converter version
+in the release workflow manually each month, as it uses a direct download.
+
+Inspect changes to scripts, registry URLs, lockfile integrity and action
+commit IDs before running a proposed update. In a disposable checkout with
+Node.js 22 and no release credentials, run the following commands.
+
+```sh
+npm ci --ignore-scripts
+npm test
+npm run check
+```
+
+The check bundles the Worker in dry-run mode and type-checks the project.
+These checks do not exercise production conversion, signing or publication.
+Keep the private key out of review builds. Opening a pull request does not
+start the publisher. Merging into main affects the next scheduled or manual
+run. After that run, verify the public manifest signature and both lists
+against the signed digests, byte counts and rule counts.
+
 ## Sources and licences
 
 The generated data is derived from [EasyList](https://easylist.to/) and
